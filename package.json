@@ -1,8 +1,11 @@
 {
   "name": "bds-video-generator",
   "version": "1.0.0",
-  "description": "My Remotion video",
-  "repository": {},
+  "description": "Automated Vietnamese real-estate 9:16 short-video pipeline using Remotion Motion Graphics 2.0, Esri satellite tiles & offline VieNeu-TTS",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bupznguyen/bds-video-generator.git"
+  },
   "license": "MIT",
   "engines": {
     "node": "^20.19.0 || ^22.13.0 || >=24"
