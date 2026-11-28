@@ -1,5 +1,7 @@
 # 🏢 Bộ Tự Động Hóa Sản Xuất Video Ngắn Bất Động Sản (BĐS Video Generator AI)
 
+[![CI](https://github.com/bupznguyen/bds-video-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/bupznguyen/bds-video-generator/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
+
 > **Giải pháp sản xuất video ngắn BĐS (TikTok, Reels, Shorts) tỷ lệ dọc 9:16 hoàn toàn tự động bằng Code, AI Voice tiếng Việt mã nguồn mở, và đồ họa Motion Graphics 2.0.**
 
 ---
