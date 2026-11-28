@@ -1,0 +1,18 @@
+{
+  "name": "bds-video-generator",
+  "displayName": "BĐS Video Generator AI",
+  "version": "1.0.0",
+  "description": "Tự động hóa sản xuất video ngắn Bất Động Sản (TikTok/Reels/Shorts) 9:16 từ URL dự án: Crawl dữ liệu, bản đồ vệ tinh 3D, thuyết minh AI tiếng Việt tự nhiên (VieNeu-TTS), và dựng video đồ họa chuyển động Remotion chuyên nghiệp.",
+  "author": "Antigravity Real Estate Engine",
+  "skills": [
+    {
+      "name": "bds-video-generator",
+      "path": "skills/bds-video-generator/SKILL.md"
+    }
+  ],
+  "suggestedPrompts": [
+    "Tạo video ngắn BĐS từ link dự án Cafeland",
+    "Dựng video vệ tinh 3D và tuyến đường laser neon cho dự án",
+    "Tạo giọng đọc thuyết minh BĐS tiếng Việt tự nhiên với VieNeu"
+  ]
+}

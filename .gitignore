@@ -1,0 +1,13 @@
+node_modules/
+dist/
+out/
+.DS_Store
+.env*
+__pycache__/
+*.pyc
+*.mp4
+*.mp3
+*.wav
+*.mov
+cafeland_page.html
+cafeland_text.txt
